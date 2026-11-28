@@ -1,6 +1,8 @@
 # PriceProof Friday — Black Friday 2026 deal finder
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-black--friday--deal--finder--01-blue)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/FajarRizikAinulyakin/makefun-black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/FajarRizikAinulyakin/makefun-black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static deal finder for Black Friday 2026: **40 real deals** across Amazon,
 Best Buy, Target and Walmart, in 8 categories. Every price was read at the
